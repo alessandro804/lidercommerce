@@ -1,3 +1,140 @@
+# robots.txt de lidercommerce.com.br
+#
+# TRÊS CLASSES DE ROBÔ, SEPARADAS DE PROPÓSITO. Confundir uma com a
+# outra é o erro que tira o site do Google sem ninguém perceber, então
+# aqui cada uma está escrita por nome, e não deduzida da regra geral.
+#
+# REGRA DE OURO DESTE ARQUIVO: nada de CSS, de JS ou de imagem pode
+# ser barrado. Sem eles o Googlebot não renderiza a página e passa a
+# ver um site quebrado. Não existe nenhum Disallow de /assets/ abaixo,
+# e não deve passar a existir.
+#
+# Como o Google lê isto: cada robô obedece a UM grupo só, o do nome
+# mais específico que casar com ele. Por isso os grupos nomeados
+# abaixo valem mais que o "User-agent: *" do fim.
+
+
+# =====================================================================
+# 1. BUSCA
+# Estes são os que colocam o site nos resultados, da busca comum e das
+# respostas de IA. FICAM LIBERADOS. Barrar qualquer um daqui é sumir.
+# =====================================================================
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+
+# =====================================================================
+# 2. BUSCA A PEDIDO DE UMA PESSOA
+# Alguém perguntou a uma IA e ela veio abrir a página AGORA para poder
+# responder, citando a fonte. LIBERADOS: é para eles que o /llms.txt
+# existe. Barrar aqui não protege nada, só apaga a citação.
+# =====================================================================
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+
+# =====================================================================
+# 3. TREINO DE MODELO
+# Estes raspam a web para treinar modelo de IA. BARRADOS. O conteúdo é
+# da Lider Commerce e não foi publicado para virar material de treino.
+# Nenhum deles participa de busca, então barrar não custa posição.
+# =====================================================================
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+User-agent: Omgili
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: PanguBot
+Disallow: /
+
+User-agent: Timpibot
+Disallow: /
+
+User-agent: Webzio-Extended
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: AI2Bot
+Disallow: /
+
+
+# =====================================================================
+# TODO O RESTO
+# Qualquer robô que não esteja nomeado acima entra por aqui, liberado.
+# =====================================================================
+
 User-agent: *
 Allow: /
 

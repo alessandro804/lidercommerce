@@ -18,30 +18,29 @@ empresa vende e em que ponto ela está.
 
 ## Páginas principais
 
-- [Lider Commerce · Agência de Marketplace](https://lidercommerce.com.br/): Nós vendemos por você nos marketplaces. Criação de anúncios, atendimento, notas fiscais e gestão completa na Shopee, Mercado Livre, Shein e TikTok Shop. Mais de 300 empresas atendidas desde 2022.
-- [Calculadora de preços Mercado Livre e Shopee](https://lidercommerce.com.br/calculadora-de-precos-mercado-livre-e-shopee/): Calcule o preço de venda e o lucro por venda no Mercado Livre, Shopee, Shein e TikTok Shop. Taxa da plataforma, taxa fixa, imposto e margem já na conta. Grátis, sem cadastro e com resultado em PDF.
-- [Mentoria de marketplaces, presencial e online](https://lidercommerce.com.br/mentoria/): Cinco dias de imersão ao vivo com quem vende em marketplace desde 2014. Mercado Livre, Shopee, Shein e TikTok Shop, nas modalidades presencial e online, com 15 dias de acompanhamento e um ano do sistema Lider 10.
-- [Blog](https://lidercommerce.com.br/blog/): Dicas e dúvidas frequentes de quem vende em marketplace: margem, preço, título de anúncio e gestão da operação.
+- [Agência de marketplace: operação completa](https://lidercommerce.com.br/): Criamos os anúncios, respondemos os clientes, emitimos as notas e cuidamos do estoque na Shopee, Mercado Livre e Shein. Mais de 300 empresas desde 2022.
+- [Calculadora Shopee e Mercado Livre grátis](https://lidercommerce.com.br/calculadora-de-precos-mercado-livre-e-shopee/): Descubra o preço de venda e o lucro real antes de anunciar. Comissão, taxa fixa, frete e imposto já entram na conta. Grátis, sem cadastro e com PDF.
+- [Mentoria de marketplace: 5 dias ao vivo](https://lidercommerce.com.br/mentoria/): Cinco dias de imersão com quem vende desde 2014, presencial na sua empresa ou online. Mercado Livre, Shopee, Shein e TikTok Shop, do zero à operação.
+- [Blog de quem vende em marketplace](https://lidercommerce.com.br/blog/): Margem, precificação, título de anúncio e gestão da operação, explicados por quem vende em marketplace todo dia desde 2014. Sem teoria solta.
 
 ## Artigos
 
-- [Como a Lider Commerce pode te ajudar](https://lidercommerce.com.br/blog/como-a-lider-commerce-pode-te-ajudar/): Cadastro nas plataformas, mídias sociais, produtos, fiscal, vendas e suporte: o que entra no pacote da agência.
-- [Como calcular o valor ideal de venda nos marketplaces](https://lidercommerce.com.br/blog/como-calcular-o-valor-ideal-de-vendas-nos-marketplaces/): O caminho do custo até o preço de etiqueta, com cada taxa da plataforma no lugar certo.
-- [Como vender mais no marketplace com gestão profissional](https://lidercommerce.com.br/blog/como-vender-mais-no-marketplace-com-gestao-profissional/): Tráfego pago, anúncio otimizado, promoção planejada e número na mão: o que separa quem cresce de quem estaciona.
-- [O que a gente faz?](https://lidercommerce.com.br/blog/o-que-a-gente-faz/): Um resumo curto do que a agência assume quando a sua loja entra para a casa.
-- [Qual é a margem ideal para vender em marketplaces?](https://lidercommerce.com.br/blog/qual-e-a-margem-ideal-para-vender-em-marketplaces/): Quanto precisa sobrar depois da comissão, do frete e do imposto para a venda valer a pena.
-- [Título de produto: dicas para aumentar suas vendas](https://lidercommerce.com.br/blog/titulo-de-produto-dicas-para-aumentar-suas-vendas/): O que entra e o que não entra no título para a busca da plataforma te achar primeiro.
+- [Como calcular o preço de venda do produto](https://lidercommerce.com.br/blog/como-calcular-o-valor-ideal-de-vendas-nos-marketplaces/): O caminho do custo até o preço de etiqueta, com cada taxa da plataforma no lugar certo. Com o passo a passo e a conta pronta para você repetir hoje.
+- [Como vender mais no marketplace: 5 passos](https://lidercommerce.com.br/blog/como-vender-mais-no-marketplace-com-gestao-profissional/): Tráfego pago, anúncio otimizado, promoção planejada e número na mão. O que separa quem cresce de quem estaciona, em cinco frentes para começar hoje.
+- [O que a agência assume da sua operação](https://lidercommerce.com.br/blog/o-que-a-gente-faz/): Cadastro nas plataformas, mídias sociais, produtos, fiscal, vendas e suporte. Item por item, o que a Lider Commerce assume na operação do seu marketplace.
+- [Qual é a margem ideal em marketplaces](https://lidercommerce.com.br/blog/qual-e-a-margem-ideal-para-vender-em-marketplaces/): Quanto precisa sobrar depois da comissão, do frete e do imposto para a venda valer a pena, e como achar a sua margem mínima sem depender de chute.
+- [Título de produto: como aparecer na busca](https://lidercommerce.com.br/blog/titulo-de-produto-dicas-para-aumentar-suas-vendas/): O que entra e o que não entra no título para a busca da plataforma te achar primeiro. Oito regras que separam o anúncio que vende do que fica parado.
 
 ## Políticas
 
 Publicadas porque Shopee, Mercado Livre e TikTok Shop as exigem
 no cadastro de integrador.
 
-- [Política de Classificação de Dados e Criptografia](https://lidercommerce.com.br/politica-de-classificacao-de-dados-e-criptografia/): Como os dados são classificados por sensibilidade e como cada classe é protegida, em trânsito e em repouso.
-- [Política de Controle de Acesso](https://lidercommerce.com.br/politica-de-controle-de-acesso/): Quem acessa o quê, com que credencial e por quanto tempo, nos sistemas que tratam dados pessoais.
-- [Política de Privacidade e Proteção de Dados Pessoais](https://lidercommerce.com.br/politica-de-privacidade-e-protecao-de-dados-pessoais/): Como a Lider Commerce trata os dados pessoais que passam pelas lojas que opera, em conformidade com a Lei Geral de Proteção de Dados.
-- [Política de Resposta a Incidentes](https://lidercommerce.com.br/politica-de-resposta-a-incidentes/): Como detectamos, contemos e comunicamos incidentes de segurança e violações de dados.
-- [Política de Segurança da Informação](https://lidercommerce.com.br/politica-de-seguranca-da-informacao/): Como protegemos a confidencialidade, a integridade e a disponibilidade dos dados que tratamos pelos nossos clientes.
+- [Classificação de Dados e Criptografia](https://lidercommerce.com.br/politica-de-classificacao-de-dados-e-criptografia/): Como os dados são classificados por sensibilidade e como cada classe é protegida, em trânsito e em repouso, nos sistemas que a Lider Commerce opera.
+- [Política de Controle de Acesso aos Dados](https://lidercommerce.com.br/politica-de-controle-de-acesso/): Quem acessa o quê, com que credencial e por quanto tempo nos sistemas que tratam dados pessoais, e como o acesso é revisado e revogado na saída.
+- [Política de Privacidade e Proteção de Dados](https://lidercommerce.com.br/politica-de-privacidade-e-protecao-de-dados-pessoais/): Como a Lider Commerce trata os dados pessoais que passam pelas lojas que opera, quais são os seus direitos e com quem falar, em linha com a LGPD.
+- [Política de Resposta a Incidentes](https://lidercommerce.com.br/politica-de-resposta-a-incidentes/): Como detectamos, contemos e comunicamos incidentes de segurança e violações de dados: quem responde, em quanto tempo e quem precisa ser avisado.
+- [Política de Segurança da Informação](https://lidercommerce.com.br/politica-de-seguranca-da-informacao/): Como protegemos a confidencialidade, a integridade e a disponibilidade dos dados dos nossos clientes: infraestrutura, acesso, criptografia e endpoints.
 
 ## O que a Lider Commerce faz, em uma lista
 
