@@ -64,6 +64,18 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
+# A Meta tem QUATRO robos com papeis diferentes, e cada um le um grupo
+# so: o mais especifico que cita o nome dele. Os dois abaixo sao os que
+# fazem a Meta AI achar e CITAR o site, e por isso ficam liberados por
+# nome, e nao por tabela. Os outros dois, de treino, estao barrados mais
+# abaixo. Em 05/12/2026 a Meta AI respondeu "agencia de marketplace em
+# Nova Serrana" citando o site de sete concorrentes e nenhum nosso.
+User-agent: Meta-WebIndexer
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
 
 # =====================================================================
 # 3. TREINO DE MODELO
