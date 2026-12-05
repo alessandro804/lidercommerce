@@ -64,16 +64,53 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
-# A Meta tem QUATRO robos com papeis diferentes, e cada um le um grupo
-# so: o mais especifico que cita o nome dele. Os dois abaixo sao os que
-# fazem a Meta AI achar e CITAR o site, e por isso ficam liberados por
-# nome, e nao por tabela. Os outros dois, de treino, estao barrados mais
-# abaixo. Em 05/12/2026 a Meta AI respondeu "agencia de marketplace em
-# Nova Serrana" citando o site de sete concorrentes e nenhum nosso.
+# =====================================================================
+# 2b. A FAMÍLIA DA META, INTEIRA E LIBERADA
+#
+# A Meta documenta CINCO robôs, cada um com um papel diferente, e cada
+# um lê UM grupo só: o mais específico que cita o nome dele. Por isso
+# estão todos escritos aqui por nome. Robô da Meta que não aparecesse
+# nesta lista cairia no "User-agent: *" do fim e ficaria liberado sem
+# ninguém ter decidido isso, que é pior do que estar errado: é estar
+# certo por acidente.
+#
+# Por que TODOS liberados, inclusive o de treino. Em 05/12/2026 a Meta
+# AI respondeu "agência de marketplace em Nova Serrana" e "mentoria de
+# marketplace" citando o site de sete concorrentes, quatro perfis do
+# Instagram e vários locais da base dela. lidercommerce.com.br não
+# apareceu em nenhuma lista de fontes. O Alessandro decidiu abrir a
+# Meta inteira: o risco de ficar fora das respostas dela é maior, para
+# a Lider Commerce, do que o de virar material de treino.
+#
+# Se um dia quiser fechar o treino de novo, é UMA linha: trocar o
+# Allow do Meta-ExternalAgent por Disallow. Os outros quatro não têm a
+# ver com treino e devem continuar liberados.
+# =====================================================================
+
+# Busca e CITAÇÃO da Meta AI. É este que decide se o site aparece como
+# fonte numa resposta. O mais importante dos cinco para nós.
 User-agent: Meta-WebIndexer
 Allow: /
 
+# Busca o link quando UMA PESSOA pede. A própria Meta avisa que este
+# pode ignorar robots.txt, então barrar aqui seria enfeite.
 User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Treino de modelo E "melhoria de produto indexando conteúdo direto",
+# nas palavras da Meta. Estava barrado até 05/12/2026; foi o segundo
+# pedaço dessa frase que fez o Alessandro liberar.
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Publicidade e produtos de negócio da Meta.
+User-agent: Meta-ExternalAds
+Allow: /
+
+# A prévia do link quando alguém compartilha o site no WhatsApp, no
+# Instagram ou no Facebook. É quem lê o título, a descrição e a imagem
+# do cartão. Barrar este quebraria a prévia de todo link nosso.
+User-agent: facebookexternalhit
 Allow: /
 
 
@@ -82,6 +119,11 @@ Allow: /
 # Estes raspam a web para treinar modelo de IA. BARRADOS. O conteúdo é
 # da Lider Commerce e não foi publicado para virar material de treino.
 # Nenhum deles participa de busca, então barrar não custa posição.
+#
+# A META NÃO ESTÁ MAIS AQUI. Saiu em 05/12/2026, por decisão do
+# Alessandro: o robô de treino dela também indexa para produto, e
+# ficar fora das respostas da Meta custava mais do que o treino. O
+# porquê inteiro está no bloco 2b, acima.
 # =====================================================================
 
 User-agent: GPTBot
@@ -100,12 +142,6 @@ User-agent: Google-Extended
 Disallow: /
 
 User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: Meta-ExternalAgent
-Disallow: /
-
-User-agent: FacebookBot
 Disallow: /
 
 User-agent: Bytespider
