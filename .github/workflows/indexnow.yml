@@ -1,0 +1,94 @@
+# ══════════════════════════════════════════════════════════════════════
+#  AVISA O BING A CADA PUBLICAÇÃO  ·  IndexNow
+# ══════════════════════════════════════════════════════════════════════
+#  POR QUE ISTO EXISTE
+#  Em 15/12/2026 o Bing conhecia a EMPRESA (Facebook, LinkedIn, CNPJ,
+#  Econodata) e não tinha o SITE: nem buscando "Lider Commerce" o
+#  lidercommerce.com.br aparecia. O robots.txt nunca foi o problema; o
+#  Bingbot está liberado lá com nome e tudo, e o sitemap está declarado.
+#  O Bing simplesmente nunca foi avisado de que o site existe.
+#
+#  E isso não é "um buscador pequeno": o Yahoo e o DuckDuckGo servem
+#  resultado do índice do Bing. Um site fora do Bing está fora dos três.
+#
+#  O QUE ESTE ARQUIVO FAZ
+#  A cada envio para o main, pega as páginas que REALMENTE mudaram e
+#  avisa o IndexNow, que é o canal oficial do Bing e do Yandex para
+#  isso. Página nova costuma entrar em minutos em vez de semanas.
+#
+#  ★★★ SÓ O QUE MUDOU NO ENVIO, e não o catálogo inteiro toda vez: o
+#    IndexNow pede alteração, e quem manda a lista completa a cada envio
+#    ensina o Bing a ignorar o aviso. Quem decide é o `git diff` entre o
+#    antes e o depois.
+#    SENDO HONESTO sobre o que isso rende aqui: como o nome do CSS e do
+#    JS carrega carimbo de conteúdo, qualquer mexida neles troca uma
+#    linha em TODAS as páginas, e aí as 17 vão mesmo. Está certo assim,
+#    porque elas mudaram de verdade. O filtro vale para o envio que mexe
+#    em uma página só, que é o caso mais comum.
+#
+#  ★★ NÃO TEM SEGREDO AQUI, e não precisa ter. A autenticação do
+#    IndexNow é o próprio arquivo de chave estar no ar na raiz do
+#    domínio: quem publica lá é dono do site. Por isso a chave fica no
+#    repositório, à vista, e não em `secrets`. Se um dia vazar, é só
+#    gerar outra e trocar o arquivo.
+#
+#  ★ RODA NO GITHUB e não na máquina de ninguém, porque é de lá que sai
+#    a publicação.
+#
+#  ISTO NÃO SUBSTITUI o cadastro no Bing Webmaster Tools, que é o que
+#  apresenta o site ao Bing pela primeira vez. O IndexNow é o empurrão
+#  de cada publicação depois disso.
+# ══════════════════════════════════════════════════════════════════════
+name: Avisar o Bing (IndexNow)
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Juntar as páginas que mudaram e avisar o IndexNow
+        env:
+          CHAVE: 8667191d3648a49e943333d9d05b4abb
+          HOST: lidercommerce.com.br
+        run: |
+          set -euo pipefail
+
+          URLS=$(git diff --name-only --diff-filter=AM HEAD^ HEAD \
+            | grep -E '(^|/)index\.html$' \
+            | sed -e 's#index\.html$##' -e 's#^#https://'"$HOST"'/#' \
+            | sort -u || true)
+
+          if [ -z "$URLS" ]; then
+            echo "Nenhuma página mudou neste envio. Nada a avisar."
+            exit 0
+          fi
+
+          echo "Páginas a avisar:"
+          echo "$URLS"
+
+          CORPO=$(printf '%s\n' "$URLS" | python3 -c 'import json,sys,os; u=[l.strip() for l in sys.stdin if l.strip()]; h=os.environ["HOST"]; k=os.environ["CHAVE"]; print(json.dumps({"host":h,"key":k,"keyLocation":"https://%s/%s.txt"%(h,k),"urlList":u}))')
+
+          CODIGO=$(curl -sS -o /tmp/resposta.txt -w '%{http_code}' \
+            -X POST 'https://api.indexnow.org/indexnow' \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            --data-raw "$CORPO")
+
+          echo "IndexNow respondeu $CODIGO"
+          cat /tmp/resposta.txt || true
+
+          # 200 e 202 são os dois jeitos de dizer "recebi".
+          case "$CODIGO" in
+            200|202) echo "Avisado." ;;
+            *) echo "O aviso não foi aceito. Isso NÃO derruba a publicação:"
+               echo "o site já está no ar, só o empurrão ao Bing falhou." ;;
+          esac
