@@ -56,20 +56,56 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lidercommerce.com.br/calculadora-amazon/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lidercommerce.com.br/calculadora-de-taxas-por-marketplace/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://lidercommerce.com.br/calculadora-kwai-shop/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lidercommerce.com.br/calculadora-magalu/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://lidercommerce.com.br/calculadora-mercado-livre/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lidercommerce.com.br/calculadora-shein/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://lidercommerce.com.br/calculadora-shopee/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lidercommerce.com.br/calculadora-temu/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lidercommerce.com.br/calculadora-tiktok-shop/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
